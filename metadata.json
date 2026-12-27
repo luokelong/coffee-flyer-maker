@@ -1,0 +1,8 @@
+{
+  "name": "Coffee Flyer Maker",
+  "description": "Customize retro coffee flyers with vector mascot illustrations, opening hours, multi-up layouts, and print themes in US Letter and A4.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
